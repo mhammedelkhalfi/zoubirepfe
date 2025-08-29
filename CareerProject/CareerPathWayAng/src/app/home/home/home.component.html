@@ -1,0 +1,371 @@
+<div class="min-h-screen bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-[#0E2148] shadow-lg fixed w-full z-10 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16">
+          <div class="flex items-center">
+            <div class="flex-shrink-0 flex items-center">
+              <i class="fas fa-arrow-up text-[#E3D095] text-2xl mr-2 animate-bounce-slow"></i>
+              <span class="text-xl font-bold text-[#E3D095]">NextStep</span>
+              <div class="text-xs text-[#E3D095] -mt-1 -m-10">By Innucloud</div>
+            </div>
+          </div>
+          <div class="hidden md:flex items-center space-x-8">
+            <a href="#home" class="nav-link text-[#E3D095] hover:text-white px-3 py-2 text-sm font-medium transition-all duration-300">Home</a>
+            <a href="#services" class="nav-link text-[#E3D095] hover:text-white px-3 py-2 text-sm font-medium transition-all duration-300">Services</a>
+            <a href="#about" class="nav-link text-[#E3D095] hover:text-white px-3 py-2 text-sm font-medium transition-all duration-300">About Me</a>
+            <a href="#testimonials" class="nav-link text-[#E3D095] hover:text-white px-3 py-2 text-sm font-medium transition-all duration-300">Success Stories</a>
+            <a href="#contact" class="nav-link text-[#E3D095] hover:text-white px-3 py-2 text-sm font-medium transition-all duration-300">Contact</a>
+          </div>
+          <div class="hidden md:flex items-center">
+            <button (click)="bookSession()" class="bg-[#7965C1] hover:bg-[#483AA0] text-white px-4 py-2 rounded-md text-sm font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
+              Book a Session
+            </button>
+          </div>
+          <div class="md:hidden flex items-center">
+            <button id="mobile-menu-button" class="text-[#E3D095] hover:text-white focus:outline-none transition-colors duration-300">
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobile-menu" class="md:hidden hidden bg-[#0E2148] shadow-lg animate-slide-down">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+          <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-[#E3D095] hover:text-white hover:bg-[#483AA0] transition-all duration-300">Home</a>
+          <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-[#E3D095] hover:text-white hover:bg-[#483AA0] transition-all duration-300">Services</a>
+          <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-[#E3D095] hover:text-white hover:bg-[#483AA0] transition-all duration-300">About Me</a>
+          <a href="#testimonials" class="block px-3 py-2 rounded-md text-base font-medium text-[#E3D095] hover:text-white hover:bg-[#483AA0] transition-all duration-300">Success Stories</a>
+          <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-[#E3D095] hover:text-white hover:bg-[#483AA0] transition-all duration-300">Contact</a>
+          <button (click)="bookSession()" class="w-full mt-2 bg-[#7965C1] hover:bg-[#483AA0] text-white px-4 py-2 rounded-md text-sm font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
+            Book a Session
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+      <!-- Animated background elements -->
+      <div class="absolute inset-0 opacity-20">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" class="absolute bottom-0 w-full h-full">
+          <path fill="rgba(255,255,255,0.2)" fill-opacity="1" d="M0,192L48,176C96,160,192,128,288,133.3C384,139,480,181,576,186.7C672,192,768,160,864,154.7C960,149,1056,171,1152,165.3C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+        </svg>
+      </div>
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="md:flex items-center">
+          <div class="md:w-1/2 mb-10 md:mb-0 animate-fade-in">
+            <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+              Take Your <span class="text-gradient">NextStep</span> Forward
+            </h1>
+            <p class="text-xl mb-8 opacity-90 animate-slide-up" style="animation-delay: 200ms">
+              Personalized career coaching and development services to help you achieve your professional goals.
+            </p>
+            <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 animate-slide-up" style="animation-delay: 400ms">
+              <button (click)="bookSession()" class="bg-white text-[#483AA0] hover:bg-gray-100 px-6 py-3 rounded-lg font-semibold text-lg transition duration-300 shadow-lg hover:scale-105 transform">
+                Book a Session
+              </button>
+              <a routerLink="/courses" class="border-2 border-white text-white hover:bg-white hover:bg-opacity-10 px-6 py-3 rounded-lg font-semibold text-lg transition duration-300 hover:scale-105 transform">
+                <i class="fas fa-graduation-cap mr-2"></i> Explore Courses
+              </a>
+            </div>
+          </div>
+          <div class="md:w-1/2 flex justify-center animate-fade-in" style="animation-delay: 300ms">
+            <img src="assets/imgs/MW-HB495_work_ZH_20190107211433.jpg" alt="Career coaching" class="rounded-xl shadow-2xl w-full max-w-md animate-float hover:scale-105 transform transition duration-300">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-white py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div *ngIf="error" class="mb-8 p-4 bg-red-100 border border-red-400 text-red-700 rounded">
+          {{ error }}
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div class="p-6 rounded-lg border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+            <div class="text-[#7965C1] text-4xl font-bold mb-2">
+              <ng-container *ngIf="!isLoading">{{ stats.yearsExperience }}+</ng-container>
+              <div *ngIf="isLoading" class="animate-pulse bg-[#7965C1] bg-opacity-20 h-8 w-16 mx-auto rounded"></div>
+            </div>
+            <div class="text-gray-600">Years Experience</div>
+          </div>
+          <div class="p-6 rounded-lg border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+            <div class="text-[#7965C1] text-4xl font-bold mb-2">
+              <ng-container *ngIf="!isLoading">{{ stats.clientsHelped }}+</ng-container>
+              <div *ngIf="isLoading" class="animate-pulse bg-[#7965C1] bg-opacity-20 h-8 w-16 mx-auto rounded"></div>
+            </div>
+            <div class="text-gray-600">Clients Helped</div>
+          </div>
+          <div class="p-6 rounded-lg border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+            <div class="text-[#7965C1] text-4xl font-bold mb-2">
+              <ng-container *ngIf="!isLoading">{{ stats.successRate }}%</ng-container>
+              <div *ngIf="isLoading" class="animate-pulse bg-[#7965C1] bg-opacity-20 h-8 w-16 mx-auto rounded"></div>
+            </div>
+            <div class="text-gray-600">Success Rate</div>
+          </div>
+          <div class="p-6 rounded-lg border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+            <div class="text-[#7965C1] text-4xl font-bold mb-2">
+              <ng-container *ngIf="!isLoading">{{ stats.personalizedApproach }}%</ng-container>
+              <div *ngIf="isLoading" class="animate-pulse bg-[#7965C1] bg-opacity-20 h-8 w-16 mx-auto rounded"></div>
+            </div>
+            <div class="text-gray-600">Personalized Approach</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Our <span class="text-[#483AA0]">Services</span></h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">Tailored career development services designed to meet your unique needs and goals.</p>
+        </div>
+
+        <div *ngIf="error" class="mb-8 p-4 bg-red-100 border border-red-400 text-red-700 rounded">
+          {{ error }}
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <ng-container *ngIf="!isLoading">
+            <div *ngFor="let service of services" class="bg-white rounded-xl overflow-hidden shadow-lg card-hover transition duration-500 animate-floating">
+              <div class="h-48 relative">
+                <img [src]="service.image" [alt]="service.title" class="w-full h-full object-cover">
+                <div [class]="'absolute inset-0 ' + service.color + '-100 bg-opacity-50 flex items-center justify-center service-icon-container'">
+                  <i [class]="'fas ' + service.icon + ' ' + service.color + '-500 text-6xl service-icon'"></i>
+                </div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold text-gray-900 mb-4">{{ service.title }}</h3>
+                <p class="text-gray-600 mb-4">{{ service.description }}</p>
+                <div class="flex justify-between items-center">
+                  <div [class]="'text-' + service.color + '-500 font-bold'">{{ service.price }}</div>
+                  <button (click)="bookSession()" [class]="'text-' + service.color + '-500 hover:text-' + service.color + '-700 font-medium flex items-center'">
+                    Book Now <i class="fas fa-arrow-right ml-2"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </ng-container>
+
+          <!-- Loading skeletons -->
+          <ng-container *ngIf="isLoading">
+            <div *ngFor="let i of [1,2,3]" class="bg-white rounded-xl overflow-hidden shadow-lg">
+              <div class="h-48 bg-gray-200 animate-pulse"></div>
+              <div class="p-6">
+                <div class="h-6 bg-gray-200 rounded animate-pulse mb-4"></div>
+                <div class="h-4 bg-gray-200 rounded animate-pulse mb-2"></div>
+                <div class="h-4 bg-gray-200 rounded animate-pulse mb-2"></div>
+                <div class="h-4 bg-gray-200 rounded animate-pulse mb-4"></div>
+                <div class="flex justify-between items-center">
+                  <div class="h-4 w-24 bg-gray-200 rounded animate-pulse"></div>
+                  <div class="h-4 w-20 bg-gray-200 rounded animate-pulse"></div>
+                </div>
+              </div>
+            </div>
+          </ng-container>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="md:flex items-center">
+          <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center">
+            <img src="assets/imgs/aboutme.jpg" alt="Career Coach" class="rounded-full w-64 h-64 object-cover profile-image">
+          </div>
+          <div class="md:w-2/3 md:pl-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">About <span class="text-[#483AA0]">Me</span></h2>
+            <p class="text-gray-600 mb-6 text-lg">Hi, I'm Alex Johnson, your personal career development coach with over 15 years of experience helping professionals like you navigate their career paths.</p>
+            <p class="text-gray-600 mb-6">After spending a decade in corporate HR leadership roles at Fortune 500 companies, I discovered my passion for helping individuals achieve their full potential. My approach combines practical corporate insights with personalized coaching techniques.</p>
+            <p class="text-gray-600 mb-8">I believe every career journey is unique, and I'm committed to providing tailored guidance that helps you take meaningful steps toward your professional aspirations.</p>
+            <div class="flex flex-wrap gap-4">
+              <div class="bg-[#7965C1] bg-opacity-10 px-4 py-2 rounded-full">
+                <span class="text-[#483AA0] font-medium">HR Leadership</span>
+              </div>
+              <div class="bg-[#7965C1] bg-opacity-10 px-4 py-2 rounded-full">
+                <span class="text-[#483AA0] font-medium">Career Strategy</span>
+              </div>
+              <div class="bg-[#7965C1] bg-opacity-10 px-4 py-2 rounded-full">
+                <span class="text-[#483AA0] font-medium">Executive Coaching</span>
+              </div>
+              <div class="bg-[#7965C1] bg-opacity-10 px-4 py-2 rounded-full">
+                <span class="text-[#483AA0] font-medium">Talent Development</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl font-bold text-gray-900 mb-4">Client <span class="text-[#483AA0]">Success Stories</span></h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">Hear from professionals who transformed their careers with personalized guidance.</p>
+        </div>
+
+        <div *ngIf="error" class="mb-8 p-4 bg-red-100 border border-red-400 text-red-700 rounded">
+          {{ error }}
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <ng-container *ngIf="!isLoading">
+            <div *ngFor="let testimonial of testimonials" class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition duration-300 hover-scale">
+              <div class="flex items-center mb-6">
+                <img [src]="testimonial.image" [alt]="testimonial.name" class="w-16 h-16 rounded-full object-cover">
+                <div class="ml-4">
+                  <h4 class="text-lg font-semibold text-gray-900">{{ testimonial.name }}</h4>
+                  <p class="text-[#7965C1]">{{ testimonial.position }}</p>
+                </div>
+              </div>
+              <p class="text-gray-600 italic mb-4">{{ testimonial.content }}</p>
+              <div class="flex text-yellow-400">
+                <i *ngFor="let star of [].constructor(testimonial.rating)" class="fas fa-star"></i>
+              </div>
+            </div>
+          </ng-container>
+
+          <!-- Loading skeletons -->
+          <ng-container *ngIf="isLoading">
+            <div *ngFor="let i of [1,2]" class="bg-white p-8 rounded-xl shadow-sm">
+              <div class="flex items-center mb-6">
+                <div class="w-16 h-16 rounded-full bg-gray-200 animate-pulse"></div>
+                <div class="ml-4">
+                  <div class="h-5 w-32 bg-gray-200 rounded animate-pulse mb-2"></div>
+                  <div class="h-4 w-24 bg-gray-200 rounded animate-pulse"></div>
+                </div>
+              </div>
+              <div class="space-y-2">
+                <div class="h-4 bg-gray-200 rounded animate-pulse"></div>
+                <div class="h-4 bg-gray-200 rounded animate-pulse"></div>
+                <div class="h-4 w-3/4 bg-gray-200 rounded animate-pulse"></div>
+              </div>
+              <div class="flex mt-4">
+                <div *ngFor="let i of [1,2,3,4,5]" class="h-4 w-4 bg-gray-200 rounded-full animate-pulse mr-1"></div>
+              </div>
+            </div>
+          </ng-container>
+        </div>
+
+        <div class="mt-12 text-center">
+          <button (click)="bookSession()" class="border-2 border-[#483AA0] text-[#483AA0] hover:bg-[#483AA0] hover:text-white px-8 py-3 rounded-lg font-semibold text-lg transition duration-300">
+            Start Your Success Story
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div>
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Get In <span class="text-[#483AA0]">Touch</span></h2>
+            <p class="text-gray-600 mb-8 text-lg">Have questions about my services or ready to start your career transformation? I'd love to hear from you.</p>
+
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="bg-[#7965C1] bg-opacity-10 p-3 rounded-full mr-4">
+                  <i class="fas fa-map-marker-alt text-[#483AA0]"></i>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900">Location</h4>
+                  <p class="text-gray-600">Virtual sessions available worldwide<br>Based in Chicago, IL</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="bg-[#7965C1] bg-opacity-10 p-3 rounded-full mr-4">
+                  <i class="fas fa-envelope text-[#483AA0]"></i>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900">Email</h4>
+                  <p class="text-gray-600">alex&#64;nextstepcoaching.com<br>support&#64;nextstepcoaching.com</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="bg-[#7965C1] bg-opacity-10 p-3 rounded-full mr-4">
+                  <i class="fas fa-phone-alt text-[#483AA0]"></i>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900">Call</h4>
+                  <p class="text-gray-600">+1 (555) 123-4567<br>Mon-Fri, 9am-5pm CST</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-8">
+              <h4 class="text-lg font-semibold text-gray-900 mb-4">Follow Me</h4>
+              <div class="flex space-x-4">
+                <a href="#" class="bg-gray-100 hover:bg-[#7965C1] hover:bg-opacity-10 w-10 h-10 rounded-full flex items-center justify-center text-gray-600 hover:text-[#483AA0] transition duration-300">
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="bg-gray-100 hover:bg-[#7965C1] hover:bg-opacity-10 w-10 h-10 rounded-full flex items-center justify-center text-gray-600 hover:text-[#483AA0] transition duration-300">
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="bg-gray-100 hover:bg-[#7965C1] hover:bg-opacity-10 w-10 h-10 rounded-full flex items-center justify-center text-gray-600 hover:text-[#483AA0] transition duration-300">
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-gray-50 p-8 rounded-xl shadow-sm">
+            <h3 class="text-2xl font-bold text-gray-900 mb-6">Schedule a Consultation</h3>
+            <form>
+              <div class="mb-6">
+                <label for="name" class="block text-gray-700 font-medium mb-2">Your Name</label>
+                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#7965C1] focus:ring-opacity-20 focus:border-[#483AA0] outline-none transition duration-300">
+              </div>
+              <div class="mb-6">
+                <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#7965C1] focus:ring-opacity-20 focus:border-[#483AA0] outline-none transition duration-300">
+              </div>
+              <div class="mb-6">
+                <label for="service" class="block text-gray-700 font-medium mb-2">Service Interested In</label>
+                <select id="service" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#7965C1] focus:ring-opacity-20 focus:border-[#483AA0] outline-none transition duration-300">
+                  <option value="">Select a service</option>
+                  <option value="coaching">Career Coaching</option>
+                  <option value="resume">Resume Makeover</option>
+                  <option value="interview">Interview Preparation</option>
+                  <option value="package">Complete Career Package</option>
+                </select>
+              </div>
+              <div class="mb-6">
+                <label for="message" class="block text-gray-700 font-medium mb-2">Your Goals</label>
+                <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#7965C1] focus:ring-opacity-20 focus:border-[#483AA0] outline-none transition duration-300" placeholder="What would you like to achieve?"></textarea>
+              </div>
+              <button type="submit" class="w-full bg-[#483AA0] hover:bg-[#0E2148] text-white px-6 py-3 rounded-lg font-semibold transition duration-300 shadow-lg animate-pulse-slow">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-bg text-white py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Take Your NextStep?</h2>
+        <p class="text-xl mb-8 max-w-3xl mx-auto">Let's work together to create a personalized plan for your career success.</p>
+        <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+          <button (click)="bookSession()" class="bg-white text-[#483AA0] hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition duration-300 shadow-lg">
+            Book a Discovery Call
+          </button>
+          <a routerLink="/contact" class="border-2 border-white text-white hover:bg-white hover:bg-opacity-10 px-8 py-4 rounded-lg font-semibold text-lg transition duration-300">
+            <i class="fas fa-envelope mr-2"></i> Contact Us
+          </a>
+        </div>
+      </div>
+    </section>
+</div>
